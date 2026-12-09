@@ -1374,6 +1374,12 @@ input[type="text"] {
   display: flex;
   justify-content: space-around;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+}
+@media screen and (min-width: 768px) {
+  .timeline > li.timeline-unverted .flex { justify-content: flex-end; }
+  .timeline > li.timeline-inverted .flex { justify-content: flex-start; }
 }
 .email{
   width: 170px;
